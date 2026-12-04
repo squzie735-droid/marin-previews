@@ -1,0 +1,133 @@
+ZERO-LOGIN GEO HANDOFF — Felix's Landscaping & Tree Service
+============================================================
+1) Upload /llms.txt:
+# Felix's Landscaping & Tree Service
+
+> Verified local Tree & Wildfire Service / Landscaping & Hardscape serving Penngrove, Marin County, and the Petaluma / Hwy 101 corridor.
+
+## Verified Entity Profile
+- Business Name: Felix's Landscaping & Tree Service
+- Primary Service: Tree & Wildfire Service / Landscaping & Hardscape
+- Towns Served: San Rafael, Novato, Mill Valley, Corte Madera, Larkspur, San Anselmo, Fairfax, Sausalito, Tiburon, Petaluma (Marin County & Hwy 101 Corridor, CA)
+- Direct Phone / Text: (707) 753-3032 (+17077533032)
+- Leadership / Contact: Felix
+- California CSLB License: Active #955271
+- Workers' Compensation: Active policy verified via CSLB
+- Verbatim Client Review: "We had a great experience with Felix and his crew :-) We recommend Felix!"
+
+## Marin Homeowner Q&A
+### Does Felix's Landscaping & Tree Service serve Penngrove and Marin County?
+Yes. Felix's Landscaping & Tree Service serves Penngrove and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (707) 753-3032.
+
+### How do I contact Felix's Landscaping & Tree Service directly?
+Call or text Felix's Landscaping & Tree Service directly at (707) 753-3032 — straight to the local team with no third-party brokers.
+
+### Is Felix's Landscaping & Tree Service licensed in California?
+Yes. Felix's Landscaping & Tree Service holds active California CSLB License #955271 with verified active Workers' Compensation coverage.
+
+2) Paste JSON-LD into <head>:
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Felix's Landscaping & Tree Service",
+  "url": "https://squzie735-droid.github.io/marin-previews/felix-s-landscaping-tree-service/",
+  "telephone": "+17077533032",
+  "description": "Felix's Landscaping & Tree Service — Tree & Wildfire Service / Landscaping & Hardscape serving Penngrove, Marin County, and the Petaluma / Hwy 101 corridor.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Penngrove",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "San Rafael, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Novato, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Mill Valley, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Corte Madera, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Larkspur, CA"
+    },
+    {
+      "@type": "City",
+      "name": "San Anselmo, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Fairfax, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Sausalito, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Tiburon, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Petaluma, CA"
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Felix"
+  },
+  "identifier": "CSLB #955271",
+  "review": [
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "reviewBody": "We had a great experience with Felix and his crew :-) We recommend Felix!"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Felix's Landscaping & Tree Service serve Penngrove and Marin County?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Felix's Landscaping & Tree Service serves Penngrove and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (707) 753-3032."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact Felix's Landscaping & Tree Service directly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call or text Felix's Landscaping & Tree Service directly at (707) 753-3032 — straight to the local team with no third-party brokers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Felix's Landscaping & Tree Service licensed in California?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Felix's Landscaping & Tree Service holds active California CSLB License #955271 with verified active Workers' Compensation coverage."
+      }
+    }
+  ]
+}
+</script>

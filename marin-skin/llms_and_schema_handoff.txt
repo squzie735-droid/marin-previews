@@ -1,0 +1,103 @@
+ZERO-LOGIN GEO HANDOFF — Marin Skin
+============================================================
+1) Upload /llms.txt:
+# Marin Skin
+
+> Verified local Medspa / Aesthetics serving Mill Valley, Marin County, and the Petaluma / Hwy 101 corridor.
+
+## Verified Entity Profile
+- Business Name: Marin Skin
+- Primary Service: Medspa / Aesthetics
+- Towns Served: San Rafael, Novato, Mill Valley, Corte Madera, Larkspur, San Anselmo, Fairfax, Sausalito, Tiburon, Petaluma (Marin County & Hwy 101 Corridor, CA)
+- Direct Phone / Text: (415) 770-5155 (+14157705155)
+
+## Marin Homeowner Q&A
+### Does Marin Skin serve Mill Valley and Marin County?
+Yes. Marin Skin serves Mill Valley and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (415) 770-5155.
+
+### How do I contact Marin Skin directly?
+Call or text Marin Skin directly at (415) 770-5155 — straight to the local team with no third-party brokers.
+
+2) Paste JSON-LD into <head>:
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Marin Skin",
+  "url": "https://squzie735-droid.github.io/marin-previews/marin-skin/",
+  "telephone": "+14157705155",
+  "description": "Marin Skin — Medspa / Aesthetics serving Mill Valley, Marin County, and the Petaluma / Hwy 101 corridor.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mill Valley",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "San Rafael, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Novato, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Mill Valley, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Corte Madera, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Larkspur, CA"
+    },
+    {
+      "@type": "City",
+      "name": "San Anselmo, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Fairfax, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Sausalito, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Tiburon, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Petaluma, CA"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Marin Skin serve Mill Valley and Marin County?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Marin Skin serves Mill Valley and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (415) 770-5155."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact Marin Skin directly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call or text Marin Skin directly at (415) 770-5155 — straight to the local team with no third-party brokers."
+      }
+    }
+  ]
+}
+</script>

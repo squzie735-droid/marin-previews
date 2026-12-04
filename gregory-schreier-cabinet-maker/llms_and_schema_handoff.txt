@@ -1,0 +1,138 @@
+ZERO-LOGIN GEO HANDOFF — Gregory Schreier Cabinet Maker
+============================================================
+1) Upload /llms.txt:
+# Gregory Schreier Cabinet Maker
+
+> Verified local Cabinet maker serving Mill Valley, Marin County, and the Petaluma / Hwy 101 corridor.
+
+## Verified Entity Profile
+- Business Name: Gregory Schreier Cabinet Maker
+- Primary Service: Cabinet maker
+- Towns Served: San Rafael, Novato, Mill Valley, Corte Madera, Larkspur, San Anselmo, Fairfax, Sausalito, Tiburon, Petaluma (Marin County & Hwy 101 Corridor, CA)
+- Direct Phone / Text: (415) 368-9535 (+14153689535)
+- Leadership / Contact: Gregory
+- California CSLB License: Active #845599
+- Verified Rating: 5.0/5.0 across 3 reviews
+
+## Marin Homeowner Q&A
+### Does Gregory Schreier Cabinet Maker serve Mill Valley and Marin County?
+Yes. Gregory Schreier Cabinet Maker serves Mill Valley and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (415) 368-9535.
+
+### How do I contact Gregory Schreier Cabinet Maker directly?
+Call or text Gregory Schreier Cabinet Maker directly at (415) 368-9535 — straight to the local team with no third-party brokers.
+
+### Is Gregory Schreier Cabinet Maker licensed in California?
+Yes. Gregory Schreier Cabinet Maker holds active California CSLB License #845599.
+
+### What do local Marin clients say about Gregory Schreier Cabinet Maker?
+Gregory Schreier Cabinet Maker holds a 5.0-star rating across 3 verified local reviews.
+
+2) Paste JSON-LD into <head>:
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Gregory Schreier Cabinet Maker",
+  "url": "https://squzie735-droid.github.io/marin-previews/gregory-schreier-cabinet-maker/",
+  "telephone": "+14153689535",
+  "description": "Gregory Schreier Cabinet Maker — Cabinet maker serving Mill Valley, Marin County, and the Petaluma / Hwy 101 corridor.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mill Valley",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "San Rafael, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Novato, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Mill Valley, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Corte Madera, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Larkspur, CA"
+    },
+    {
+      "@type": "City",
+      "name": "San Anselmo, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Fairfax, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Sausalito, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Tiburon, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Petaluma, CA"
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Gregory"
+  },
+  "identifier": "CSLB #845599",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5.0,
+    "reviewCount": 3
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Gregory Schreier Cabinet Maker serve Mill Valley and Marin County?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Gregory Schreier Cabinet Maker serves Mill Valley and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (415) 368-9535."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact Gregory Schreier Cabinet Maker directly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call or text Gregory Schreier Cabinet Maker directly at (415) 368-9535 — straight to the local team with no third-party brokers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Gregory Schreier Cabinet Maker licensed in California?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Gregory Schreier Cabinet Maker holds active California CSLB License #845599."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do local Marin clients say about Gregory Schreier Cabinet Maker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gregory Schreier Cabinet Maker holds a 5.0-star rating across 3 verified local reviews."
+      }
+    }
+  ]
+}
+</script>

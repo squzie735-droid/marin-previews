@@ -1,0 +1,122 @@
+ZERO-LOGIN GEO HANDOFF — Doniel Ellis Designs Landscaping
+============================================================
+1) Upload /llms.txt:
+# Doniel Ellis Designs Landscaping
+
+> Verified local Landscaper serving San Anselmo, Marin County, and the Petaluma / Hwy 101 corridor.
+
+## Verified Entity Profile
+- Business Name: Doniel Ellis Designs Landscaping
+- Primary Service: Landscaper
+- Towns Served: San Rafael, Novato, Mill Valley, Corte Madera, Larkspur, San Anselmo, Fairfax, Sausalito, Tiburon, Petaluma (Marin County & Hwy 101 Corridor, CA)
+- Direct Phone / Text: (415) 637-3941 (+14156373941)
+- Leadership / Contact: Doniel
+- California CSLB License: Active #994837
+- Workers' Compensation: Active policy verified via CSLB
+
+## Marin Homeowner Q&A
+### Does Doniel Ellis Designs Landscaping serve San Anselmo and Marin County?
+Yes. Doniel Ellis Designs Landscaping serves San Anselmo and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (415) 637-3941.
+
+### How do I contact Doniel Ellis Designs Landscaping directly?
+Call or text Doniel Ellis Designs Landscaping directly at (415) 637-3941 — straight to the local team with no third-party brokers.
+
+### Is Doniel Ellis Designs Landscaping licensed in California?
+Yes. Doniel Ellis Designs Landscaping holds active California CSLB License #994837 with verified active Workers' Compensation coverage.
+
+2) Paste JSON-LD into <head>:
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Doniel Ellis Designs Landscaping",
+  "url": "https://squzie735-droid.github.io/marin-previews/doniel-ellis-designs-landscaping/",
+  "telephone": "+14156373941",
+  "description": "Doniel Ellis Designs Landscaping — Landscaper serving San Anselmo, Marin County, and the Petaluma / Hwy 101 corridor.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Anselmo",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "San Rafael, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Novato, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Mill Valley, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Corte Madera, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Larkspur, CA"
+    },
+    {
+      "@type": "City",
+      "name": "San Anselmo, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Fairfax, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Sausalito, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Tiburon, CA"
+    },
+    {
+      "@type": "City",
+      "name": "Petaluma, CA"
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Doniel"
+  },
+  "identifier": "CSLB #994837"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Doniel Ellis Designs Landscaping serve San Anselmo and Marin County?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Doniel Ellis Designs Landscaping serves San Anselmo and surrounding Marin County & Hwy 101 communities including San Rafael, Novato, Mill Valley, Corte Madera, San Anselmo, Fairfax, Larkspur, Sausalito, Tiburon, and Petaluma. Direct call or text: (415) 637-3941."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact Doniel Ellis Designs Landscaping directly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call or text Doniel Ellis Designs Landscaping directly at (415) 637-3941 — straight to the local team with no third-party brokers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Doniel Ellis Designs Landscaping licensed in California?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Doniel Ellis Designs Landscaping holds active California CSLB License #994837 with verified active Workers' Compensation coverage."
+      }
+    }
+  ]
+}
+</script>
