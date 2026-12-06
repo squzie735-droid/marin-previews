@@ -168,6 +168,11 @@
         position: absolute; left: 0; right: 0; bottom: 0; z-index: 4;
         padding: 20px 18px max(22px, env(safe-area-inset-bottom)); max-width: 100%;
       }
+      body.has-agent-bar .hero-copy { padding-bottom: 122px; }
+      .agent-bar { padding: 10px 12px; gap: 8px; left: 10px; right: 10px; }
+      .agent-bar-title { font-size: 0.72rem; width: 100%; }
+      .agent-bar-btns { width: 100%; }
+      .agent-bar-btns .btn-ghost, .agent-bar-btns .btn-gold { padding: 8px 11px; font-size: 0.67rem; }
       .hero-title { font-size: 2.35rem; margin-bottom: 6px; }
       .hero-tagline { font-size: 0.88rem; margin-bottom: 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
       .hero-stats { gap: 14px; padding: 10px 0; margin-bottom: 12px; }
@@ -695,7 +700,7 @@
   </div>
 
   <script>
-    const CFG = {"slug": "1812-broadway-sf", "address": "1812 Broadway", "city": "San Francisco", "zip": "94109", "price": 5800000, "price_str": "$5,800,000", "beds": 7, "baths": "4.5", "sqft": 5108, "sqft_str": "5,108", "ppsf": "$1,135", "lot_desc": "4,469 sq ft (0.10 acres)", "coords": {"lat": 37.7955126, "lng": -122.4274578}, "sightline_bearing": 301.3, "commute_hub": {"name": "SF Ferry Building", "lng": -122.3937, "lat": 37.7955, "dest_lng": -122.4783, "dest_lat": 37.8199, "mins": "10 min downtown"}, "use_public_domain_usgs": false, "schools": "Premier proximity to San Francisco independent & top-rated schools including Town School, Convent & Stuart Hall, Hamlin, University High School, and SFUSD neighborhood options.", "commute": "10 min to Financial District / Embarcadero Ferry Building, 9 min to Golden Gate Bridge & Presidio trails, 25 min to SFO.", "fire_insurance": "San Francisco Fire Department Urban Class-1 ISO coverage (non-WUI urban zone; standard premier homeowner & earthquake wrap carriers widely available).", "tax_rate": 0.0118, "tax_note": "San Francisco Prop 13 baseline (~1.18% est. annual tax). SF Documentary Transfer Tax tier: 2.25% ($5M-$10M tier) (customarily seller-paid in SF).", "agent_name": "Daria Saraf", "agent_first": "Daria", "brokerage": "Sotheby's International Realty", "dre": "DRE #01827245", "agent_phone": "+14153172970", "agent_phone_disp": "(415) 317-2970", "agent_email": "dariasaraf@gmail.com", "domain_suggestion": "1812BroadwaySF.com", "gallery": ["../lux_assets/1812-broadway-sf/gal_01.jpg", "../lux_assets/1812-broadway-sf/gal_02.jpg", "../lux_assets/1812-broadway-sf/gal_03.jpg", "../lux_assets/1812-broadway-sf/gal_04.jpg", "../lux_assets/1812-broadway-sf/gal_05.jpg", "../lux_assets/1812-broadway-sf/gal_06.jpg", "../lux_assets/1812-broadway-sf/gal_07.jpg", "../lux_assets/1812-broadway-sf/gal_08.jpg"], "spatial_views": [{"label": "Exterior Perspective", "image": "../lux_assets/1812-broadway-sf/spatial_01.jpg", "depth": "../lux_assets/1812-broadway-sf/spatial_01_depth.webp", "aspect": 0.667}, {"label": "Great Room", "image": "../lux_assets/1812-broadway-sf/spatial_06.jpg", "depth": "../lux_assets/1812-broadway-sf/spatial_06_depth.webp", "aspect": 1.5006}, {"label": "Outdoor Terrace", "image": "../lux_assets/1812-broadway-sf/spatial_02.jpg", "depth": "../lux_assets/1812-broadway-sf/spatial_02_depth.webp", "aspect": 1.5006}], "has_dollhouse": true, "stripe_997": "https://buy.stripe.com/cNi4gtb1NdJSaTYg1N5Vu06", "stripe_497": "https://buy.stripe.com/bJe28ld9VeNWd2602P5Vu05"};
+    const CFG = {"slug": "1812-broadway-sf", "address": "1812 Broadway", "city": "San Francisco", "zip": "94109", "price": 5800000, "price_str": "$5,800,000", "beds": 7, "baths": "4.5", "sqft": 5108, "sqft_str": "5,108", "ppsf": "$1,135", "lot_desc": "4,469 sq ft (0.10 acres)", "coords": {"lat": 37.7955126, "lng": -122.4274578}, "sightline_bearing": 301.3, "commute_hub": {"name": "SF Ferry Building", "lng": -122.3937, "lat": 37.7955, "dest_lng": -122.4783, "dest_lat": 37.8199, "mins": "10 min downtown"}, "use_public_domain_usgs": false, "schools": "Premier proximity to San Francisco independent & top-rated schools including Town School, Convent & Stuart Hall, Hamlin, University High School, and SFUSD neighborhood options.", "commute": "10 min to Financial District / Embarcadero Ferry Building, 9 min to Golden Gate Bridge & Presidio trails, 25 min to SFO.", "fire_insurance": "San Francisco Fire Department Urban Class-1 ISO coverage (non-WUI urban zone; standard premier homeowner & earthquake wrap carriers widely available).", "tax_rate": 0.0118, "tax_note": "San Francisco Prop 13 baseline (~1.18% est. annual tax). SF Documentary Transfer Tax tier: 2.25% ($5M-$10M tier) (customarily seller-paid in SF).", "agent_name": "Daria Saraf", "agent_first": "Daria", "brokerage": "Sotheby's International Realty", "dre": "DRE #01827245", "agent_phone": "+14153172970", "agent_phone_disp": "(415) 317-2970", "agent_email": "dariasaraf@gmail.com", "domain_suggestion": "1812BroadwaySF.com", "gallery": ["../lux_assets/1812-broadway-sf/gal_01.jpg", "../lux_assets/1812-broadway-sf/gal_02.jpg", "../lux_assets/1812-broadway-sf/gal_03.jpg", "../lux_assets/1812-broadway-sf/gal_04.jpg", "../lux_assets/1812-broadway-sf/gal_05.jpg", "../lux_assets/1812-broadway-sf/gal_06.jpg", "../lux_assets/1812-broadway-sf/gal_07.jpg", "../lux_assets/1812-broadway-sf/gal_08.jpg"], "spatial_views": [{"label": "Exterior Perspective", "image": "../lux_assets/1812-broadway-sf/spatial_01.jpg", "depth": "../lux_assets/1812-broadway-sf/spatial_01_depth.webp", "aspect": 0.7247}, {"label": "Great Room", "image": "../lux_assets/1812-broadway-sf/spatial_06.jpg", "depth": "../lux_assets/1812-broadway-sf/spatial_06_depth.webp", "aspect": 1.6306}, {"label": "Outdoor Terrace", "image": "../lux_assets/1812-broadway-sf/spatial_02.jpg", "depth": "../lux_assets/1812-broadway-sf/spatial_02_depth.webp", "aspect": 1.6306}], "has_dollhouse": true, "stripe_997": "https://buy.stripe.com/cNi4gtb1NdJSaTYg1N5Vu06", "stripe_497": "https://buy.stripe.com/bJe28ld9VeNWd2602P5Vu05"};
 
     // 1. Clean Share Helper (ALWAYS strips ?preview=agent so sellers see 100% white-label!)
     function getCleanUrl() {
@@ -723,8 +728,9 @@
     if (params.get('preview') === 'agent') {
       const bar = document.getElementById('agentBar');
       bar?.classList.add('visible');
+      document.body.classList.add('has-agent-bar');
       document.getElementById('btnShareClean')?.addEventListener('click', (e) => shareCleanLink(e.currentTarget));
-      document.getElementById('btnHideBar')?.addEventListener('click', () => bar.classList.remove('visible'));
+      document.getElementById('btnHideBar')?.addEventListener('click', () => { bar.classList.remove('visible'); document.body.classList.remove('has-agent-bar'); });
       const modal = document.getElementById('claimModal');
       document.getElementById('btnOpenClaim')?.addEventListener('click', () => modal.classList.add('open'));
       document.getElementById('btnCloseClaim')?.addEventListener('click', () => modal.classList.remove('open'));
@@ -1009,10 +1015,14 @@
           precision mediump float;
           uniform sampler2D uImg; uniform sampler2D uDepth;
           uniform vec2 uOffset; uniform float uFocus; uniform float uScale;
+          uniform float uTexAspect; uniform float uViewAspect;
           varying vec2 vUv;
           float depthAt(vec2 p){ return texture2D(uDepth, p).r; }
           void main(){
-            vec2 uv = (vUv - 0.5) / uScale + 0.5;
+            vec2 cov = vUv - 0.5;
+            if (uViewAspect > uTexAspect) { cov.y *= (uTexAspect / uViewAspect); }
+            else { cov.x *= (uViewAspect / uTexAspect); }
+            vec2 uv = cov / uScale + 0.5;
             vec2 p = uv;
             for (int i = 0; i < 16; i++) {
               vec2 q = uv + uOffset * (depthAt(clamp(p, 0.0, 1.0)) - uFocus);
@@ -1065,6 +1075,7 @@
           gl.uniform1i(gl.getUniformLocation(prog, 'uDepth'), 1);
           gl.uniform1f(gl.getUniformLocation(prog, 'uFocus'), FOCUS);
           gl.uniform1f(gl.getUniformLocation(prog, 'uScale'), COVER_SCALE);
+          gl.uniform1f(gl.getUniformLocation(prog, 'uTexAspect'), view.aspect || 1.5);
           ready = true;
           resize();
           startLoop();
@@ -1082,6 +1093,10 @@
         if (canvas.width !== w || canvas.height !== h) {
           canvas.width = w; canvas.height = h;
           gl.viewport(0, 0, w, h);
+        }
+        if (prog) {
+          gl.useProgram(prog);
+          gl.uniform1f(gl.getUniformLocation(prog, 'uViewAspect'), r.width / Math.max(1, r.height));
         }
       }
       window.addEventListener('resize', resize);
