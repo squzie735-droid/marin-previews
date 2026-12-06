@@ -171,11 +171,13 @@
         padding: 20px 18px max(22px, env(safe-area-inset-bottom)); max-width: 100%;
         text-shadow: 0 2px 14px rgba(0,0,0,0.78);
       }
-      body.has-agent-bar { --agent-h: 64px; }
-      .agent-bar { padding: 7px 10px; gap: 6px; }
+      body.has-agent-bar { --agent-h: 44px; }
+      .agent-bar { min-height: 44px; padding: 6px 10px; gap: 5px; }
       .agent-bar-title { display: none; }
-      .agent-bar-btns { width: 100%; justify-content: space-between; gap: 6px; }
-      .agent-bar-btns .btn-ghost, .agent-bar-btns .btn-gold { padding: 6px 10px; font-size: 0.66rem; letter-spacing: 0.05em; }
+      .agent-bar-btns { width: 100%; justify-content: space-between; gap: 5px; }
+      .agent-bar-btns .btn-ghost, .agent-bar-btns .btn-gold { padding: 6px 8px; font-size: 0.61rem; letter-spacing: 0.04em; }
+      .claim-dom-full { display: none; }
+      .claim-dom-short { display: inline; }
       .hero-title { font-size: 2.35rem; margin-bottom: 6px; }
       .hero-tagline { color: #e2dcd1; font-size: 0.88rem; margin-bottom: 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
       .hero-stats { gap: 14px; padding: 10px 0; margin-bottom: 12px; }
@@ -183,7 +185,7 @@
       .chapter-bar { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin-bottom: 0; }
       .chapter-bar::-webkit-scrollbar { display: none; }
       .ch-pill { white-space: nowrap; flex-shrink: 0; }
-      .hero-cta-desktop { display: none; }
+      .hero-cta-desktop { display: none !important; }
     }
 
     /* Shared Section Layout (with scroll-margin-top so fixed topbar never slices headings!) */
@@ -420,6 +422,7 @@
     .agent-bar-title strong { color: var(--gold); font-weight: 600; }
     .agent-bar-btns { display: flex; flex-wrap: nowrap; gap: 8px; align-items: center; flex-shrink: 0; }
     .agent-bar-btns .btn-ghost, .agent-bar-btns .btn-gold { padding: 6px 12px; font-size: 0.69rem; white-space: nowrap; }
+    .claim-dom-short { display: none; }
     .claim-modal {
       position: fixed; inset: 0; z-index: 130; background: rgba(5,5,7,0.82); backdrop-filter: blur(10px);
       display: none; align-items: center; justify-content: center; padding: 20px;
@@ -703,7 +706,7 @@
     <div class="agent-bar-btns">
       <a href='./hero.mp4' download='50-birch-mill-valley-9x16-cinema.mp4' class='btn-ghost'>↓ 9:16 Reel</a>
       <button id="btnShareClean" class="btn-ghost" type="button">Share w/ Seller</button>
-      <button id="btnOpenClaim" class="btn-gold" type="button">Claim 50BirchSt.com</button>
+      <button id="btnOpenClaim" class="btn-gold" type="button"><span class="claim-dom-full">Claim 50BirchSt.com</span><span class="claim-dom-short">Launch Site</span></button>
       <button id="btnHideBar" class="btn-ghost" type="button" aria-label="Dismiss preview bar">✕</button>
     </div>
   </div>
